@@ -30,6 +30,14 @@
 
 # OPPORTUNITIES EN DIAGNOSTICS 📊
 
+<img width="700" alt="Scherm­afbeelding 2023-04-20 om 11 08 21" src="https://user-images.githubusercontent.com/112861261/233317681-cfe84442-3e78-4d87-b08e-2a3810b17d67.png">
+
+
 ## AANBEVELINGEN 🗃️
 
+<img width="800" alt="Scherm­afbeelding 2023-04-20 om 11 09 12" src="https://user-images.githubusercontent.com/112861261/233317934-cc48d527-5598-43ea-99eb-bfa50bf560c4.png">
+
+
 ## DIAGNOSTISCHE GEGEVENS 📈
+<img width="800" alt="Scherm­afbeelding 2023-04-20 om 11 09 56" src="https://user-images.githubusercontent.com/112861261/233318126-9480174e-1f6b-4aaf-8e0d-f8f6762c17f0.png">
+
