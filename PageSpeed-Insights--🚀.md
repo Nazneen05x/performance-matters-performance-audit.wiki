@@ -1,3 +1,3 @@
 # MOBILE 📱
 
-<img width="700" alt="Scherm­afbeelding 2023-04-20 om 09 38 48" src="https://user-images.githubusercontent.com/112861261/233294859-9eb866a0-0712-438c-bec8-2cd1ca18d78b.png">
+<img width="600" alt="Scherm­afbeelding 2023-04-20 om 09 38 48" src="https://user-images.githubusercontent.com/112861261/233294859-9eb866a0-0712-438c-bec8-2cd1ca18d78b.png">
