@@ -3,6 +3,25 @@
 
 # METRICS 🔥
 
+## Verbeteringen 📊:
+
+## FCP - LCP:
+
+**Zorg ervoor dat tekst zichtbaar blijft tijdens het laden van weblettertypen:**
+
+Fonts (lettertypes) zijn zware bestanden, het heeft meer tijd nodig om te laden. Sommige browsers verbergen de tekst, wanneer de browser bezig is met het laden van de lettertypes. Daarom moet je de CSS-functie: font-display gebruiken om zo te zorgen dat de tekst blijft.
+
+## CLS:
+
+**Afbeeldingselementen hebben geen expliciete width en height:**
+
+Gebruik width en heigt om verschuivingen en vertraging te verminderen.
+
+## Overige:
+
+**Lever afbeeldingen in moderne indelingen:**
+
+Gebruik webP en avif afbeeldingsformaten, deze afbeeldingen hebben lage resolutie (GB). Deze afbeeldingsformaten laden sneller en minder dataverbuik.
 ## Largest Contentful Paint (LCP)
 
 <img width="550" alt="Scherm­afbeelding 2023-04-20 om 10 36 56" src="https://user-images.githubusercontent.com/112861261/233309345-ce62a247-5d48-47f8-80e6-7250e0a18ced.png">
