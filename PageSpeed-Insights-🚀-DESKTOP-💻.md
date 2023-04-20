@@ -16,6 +16,12 @@ Fonts (lettertypes) zijn zware bestanden, het heeft meer tijd nodig om te laden.
 
 Gebruik width en heigt om verschuivingen en vertraging te verminderen.
 
+## **Overige:**
+
+**Lever afbeeldingen in moderne indelingen:**
+
+Gebruik webP en avif afbeeldingsformaten, deze afbeeldingen hebben lage resolutie (GB). Deze afbeeldingsformaten laden sneller en minder dataverbuik.
+
 
 
 ## Largest Contentful Paint (LCP)
