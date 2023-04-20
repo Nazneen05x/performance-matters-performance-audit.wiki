@@ -2,6 +2,17 @@
 
 # METRICS 🔥
 
+## Verbeteringen 📊:
+
+## FCP - LCP:
+
+**Zorg ervoor dat tekst zichtbaar blijft tijdens het laden van weblettertypen:**
+
+Fonts (lettertypes) zijn zware bestanden, het heeft meer tijd nodig om te laden. Sommige browsers verbergen de tekst, wanneer de browser bezig is met het laden van de lettertypes. Daarom moet je de `CSS-functie: font-display` gebruiken om zo te zorgen dat de tekst blijft.
+
+
+
+
 ## Largest Contentful Paint (LCP)
 
 <img width="550" alt="Scherm­afbeelding 2023-04-20 om 11 03 05" src="https://user-images.githubusercontent.com/112861261/233316282-48a28cec-a23b-4b4f-aaf1-bbb22182101f.png">
@@ -13,11 +24,6 @@
 
 
 ## First Contentful Paint (FCP)
-
-**Zorg ervoor dat tekst zichtbaar blijft tijdens het laden van weblettertypen:**
-
-Fonts (lettertypes) zijn zware bestanden, het heeft meer tijd nodig om te laden. Sommige browsers verbergen de tekst, wanneer de browser bezig is met het laden van de lettertypes. Daarom moet je de `CSS-functie: font-display` gebruiken om zo te zorgen dat de tekst blijft.
-
 
 <img width="550" alt="Scherm­afbeelding 2023-04-20 om 11 04 05" src="https://user-images.githubusercontent.com/112861261/233316542-ea58aa67-4725-45dd-92e8-c79b4a4c876c.png">
 
