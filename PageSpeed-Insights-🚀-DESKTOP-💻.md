@@ -2,6 +2,27 @@
 
 # METRICS 🔥
 
+## Verbeteringen 📊:
+
+## FCP - LCP:
+
+**Zorg ervoor dat tekst zichtbaar blijft tijdens het laden van weblettertypen:**
+
+Fonts (lettertypes) zijn zware bestanden, het heeft meer tijd nodig om te laden. Sommige browsers verbergen de tekst, wanneer de browser bezig is met het laden van de lettertypes. Daarom moet je de `CSS-functie: font-display` gebruiken om zo te zorgen dat de tekst blijft.
+
+## CLS:
+
+**Afbeeldingselementen hebben geen expliciete width en height:**
+
+Gebruik width en heigt om verschuivingen en vertraging te verminderen.
+
+## **Overige:**
+
+**Lever afbeeldingen in moderne indelingen:**
+
+Gebruik webP en avif afbeeldingsformaten, deze afbeeldingen hebben lage resolutie (GB). Deze afbeeldingsformaten laden sneller en minder dataverbuik.
+
+
 ## Largest Contentful Paint (LCP)
 
 <img width="550" alt="Scherm­afbeelding 2023-04-20 om 11 03 05" src="https://user-images.githubusercontent.com/112861261/233316282-48a28cec-a23b-4b4f-aaf1-bbb22182101f.png">
@@ -28,25 +49,6 @@
 
 <img width="700" alt="Scherm­afbeelding 2023-04-20 om 15 14 29" src="https://user-images.githubusercontent.com/112861261/233377431-19a754b8-827a-46e2-b8af-4ae18b15c846.png">
 
-## Verbeteringen 📊:
-
-## FCP - LCP:
-
-**Zorg ervoor dat tekst zichtbaar blijft tijdens het laden van weblettertypen:**
-
-Fonts (lettertypes) zijn zware bestanden, het heeft meer tijd nodig om te laden. Sommige browsers verbergen de tekst, wanneer de browser bezig is met het laden van de lettertypes. Daarom moet je de `CSS-functie: font-display` gebruiken om zo te zorgen dat de tekst blijft.
-
-## CLS:
-
-**Afbeeldingselementen hebben geen expliciete width en height:**
-
-Gebruik width en heigt om verschuivingen en vertraging te verminderen.
-
-## **Overige:**
-
-**Lever afbeeldingen in moderne indelingen:**
-
-Gebruik webP en avif afbeeldingsformaten, deze afbeeldingen hebben lage resolutie (GB). Deze afbeeldingsformaten laden sneller en minder dataverbuik.
 
 # OPPORTUNITIES EN DIAGNOSTICS 📊
 
