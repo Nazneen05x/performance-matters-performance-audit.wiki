@@ -23,7 +23,8 @@
 
 <img width="550" alt="Scherm­afbeelding 2023-04-20 om 10 39 12" src="https://user-images.githubusercontent.com/112861261/233309982-e7042831-2e6b-43da-8a25-873692af6060.png">
 
-<img width="700" alt="Scherm­afbeelding 2023-04-20 om 09 58 55" src="https://user-images.githubusercontent.com/112861261/233299738-19539604-1ab1-446d-893a-17c987dc2a09.png">
+<img width="700" alt="Scherm­afbeelding 2023-04-20 om 15 13 49" src="https://user-images.githubusercontent.com/112861261/233377248-68d030b6-a6a5-4c81-9065-eafff35f0e8e.png">
+
 
 
 # OPPORTUNITIES EN DIAGNOSTICS 📊
