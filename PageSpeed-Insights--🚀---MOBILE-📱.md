@@ -1,5 +1,5 @@
 
-> Bekijk hier de audit mobile resultaten : https://pagespeed.web.dev/analysis/https-www-hva-nl/nkqyg61yph?form_factor=mobile
+> Bekijk hier de audit mobile resultaten: https://pagespeed.web.dev/analysis/https-www-hva-nl/nkqyg61yph?form_factor=mobile
 
 # METRICS 🔥
 
