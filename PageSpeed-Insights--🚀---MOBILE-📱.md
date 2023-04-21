@@ -9,7 +9,7 @@
 
 **Zorg ervoor dat tekst zichtbaar blijft tijdens het laden van weblettertypen:**
 
-Fonts (lettertypes) zijn zware bestanden, het heeft meer tijd nodig om te laden. Sommige browsers verbergen de tekst, wanneer de browser bezig is met het laden van de lettertypes. Daarom moet je de CSS-functie: font-display gebruiken om zo te zorgen dat de tekst blijft.
+Fonts (lettertypes) zijn zware bestanden, het heeft meer tijd nodig om te laden. Sommige browsers verbergen de tekst, wanneer de browser bezig is met het laden van de lettertypes. Daarom moet je de `CSS-functie: font-display` gebruiken om zo te zorgen dat de tekst blijft.
 
 ## CLS:
 
