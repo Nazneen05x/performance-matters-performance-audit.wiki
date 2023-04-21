@@ -22,6 +22,16 @@ Gebruik width en heigt om verschuivingen en vertraging te verminderen.
 **Lever afbeeldingen in moderne indelingen:**
 
 Gebruik webP en avif afbeeldingsformaten, deze afbeeldingen hebben lage resolutie (GB). Deze afbeeldingsformaten laden sneller en minder dataverbuik.
+
+## Belangrijk maar weet niet wat het betekent.
+
+<img width="700" alt="Scherm­afbeelding 2023-04-21 om 08 25 27" src="https://user-images.githubusercontent.com/112861261/233557923-45a854c0-3b54-4a33-8a1b-ba92c05daef3.png">
+
+<img width="700" alt="Scherm­afbeelding 2023-04-21 om 08 25 43" src="https://user-images.githubusercontent.com/112861261/233557964-5124d671-cdf8-445a-ae11-2440ee97091c.png">
+
+<img width="700" alt="Scherm­afbeelding 2023-04-21 om 08 25 08" src="https://user-images.githubusercontent.com/112861261/233557884-63c9d552-b3c9-4695-9920-de7c3c1ff570.png">
+
+
 ## Largest Contentful Paint (LCP)
 
 <img width="550" alt="Scherm­afbeelding 2023-04-20 om 10 36 56" src="https://user-images.githubusercontent.com/112861261/233309345-ce62a247-5d48-47f8-80e6-7250e0a18ced.png">
